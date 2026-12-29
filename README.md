@@ -23,4 +23,6 @@ Tenho interesse em engenharia de dados no setor financeiro.
 
 Meu trabalho na IN10 e na SyrData fica em repositórios privados.
 
-Coronel Fabriciano, MG
+### Contato
+
+[LinkedIn](https://www.linkedin.com/in/samuel-figueiredo-008b28275) | Coronel Fabriciano, MG
